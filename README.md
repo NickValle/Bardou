@@ -1,8 +1,15 @@
 🐦 Bardou
 O que que é esse passarinho?
 Bardou é uma plataforma web de identificação de aves por meio de inteligência artificial, criada com o propósito de aproximar pessoas da biodiversidade e tornar o conhecimento sobre as espécies mais acessível.
-
 O projeto começa com um olhar especial para as aves do Nordeste brasileiro, reunindo tecnologia, curiosidade e educação ambiental em um só lugar.
+
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-14 at 17 27 45" src="https://github.com/user-attachments/assets/7be4ac47-74fb-43b6-a162-ae3fbd91bae0" />
+A história começou com Ignacio.
+Tyrannus melancholicus · Suiriri
+
+O primeiro passarinho que inspirou o Bardou.
+
+Uma experiência que começou com uma simples dúvida e se transformou em um projeto para aproximar pessoas da natureza.
 
 💚 A história por trás do projeto
 
@@ -89,9 +96,3 @@ Bardou - O que que é esse passarinho? Descubra! 🐦💚
 
 
 
-A história começou com Ignacio.
-Tyrannus melancholicus · Suiriri
-
-O primeiro passarinho que inspirou o Bardou.
-
-Uma experiência que começou com uma simples dúvida e se transformou em um projeto para aproximar pessoas da natureza.
