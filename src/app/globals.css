@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F1E9D8;
+  --foreground: #1F2A24;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Paleta Bardou */
+  --color-tropical: #087E83;
+  --color-mata: #315C40;
+  --color-areia: #F1E9D8;
+  --color-sol: #E8A83E;
+
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}

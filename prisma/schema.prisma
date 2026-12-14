@@ -1,0 +1,93 @@
+// Schema do Bardou
+// Documentação: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Categorias da Lista Vermelha da IUCN
+enum ConservationStatus {
+  NOT_EVALUATED
+  DATA_DEFICIENT
+  LEAST_CONCERN
+  NEAR_THREATENED
+  VULNERABLE
+  ENDANGERED
+  CRITICALLY_ENDANGERED
+  EXTINCT_IN_THE_WILD
+  EXTINCT
+}
+
+// Como a espécie ocorre em um estado
+enum OccurrenceType {
+  RESIDENT
+  MIGRATORY
+  VAGRANT
+}
+
+model Species {
+  id                 Int                @id @default(autoincrement())
+  slug               String             @unique
+  commonName         String             @map("common_name")
+  scientificName     String             @unique @map("scientific_name")
+  description        String?
+  habitat            String?
+  diet               String?
+  conservationStatus ConservationStatus @default(NOT_EVALUATED) @map("conservation_status")
+
+  // Campos sugeridos (seu objetivo prevê exibir esses dados)
+  physicalCharacteristics String? @map("physical_characteristics")
+  behavior                String?
+  reproduction            String?
+  curiosities             String?
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  regions               SpeciesRegion[]
+  identificationResults IdentificationResult[]
+
+  @@map("species")
+}
+
+model SpeciesRegion {
+  id             Int            @id @default(autoincrement())
+  speciesId      Int            @map("species_id")
+  state          String         @db.VarChar(2)
+  occurrenceType OccurrenceType @map("occurrence_type")
+
+  species Species @relation(fields: [speciesId], references: [id], onDelete: Cascade)
+
+  @@unique([speciesId, state])
+  @@index([state])
+  @@map("species_regions")
+}
+
+model Identification {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now()) @map("created_at")
+
+  results IdentificationResult[]
+
+  @@map("identifications")
+}
+
+model IdentificationResult {
+  id               Int   @id @default(autoincrement())
+  identificationId Int   @map("identification_id")
+  speciesId        Int   @map("species_id")
+  confidence       Float
+  rank             Int
+
+  identification Identification @relation(fields: [identificationId], references: [id], onDelete: Cascade)
+  species        Species        @relation(fields: [speciesId], references: [id])
+
+  @@unique([identificationId, rank])
+  @@index([speciesId])
+  @@map("identification_results")
+}
