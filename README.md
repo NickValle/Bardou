@@ -62,7 +62,7 @@ O projeto também pretende oferecer orientações responsáveis para pessoas que
 - [x] Catálogo de espécies de aves do Nordeste brasileiro.
 - [x] Fichas informativas sobre cada espécie.
 - [x] Pesquisa e filtros de espécies.
-- [x]Histórico de identificações.
+- [x] Histórico de identificações.
 - [x] Sistema de favoritos.
 - [x] Diário de observações.
 - [x] Mapa de distribuição das espécies.
