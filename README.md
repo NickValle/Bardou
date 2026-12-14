@@ -1,17 +1,19 @@
-🐦 Bardou
-O que que é esse passarinho?
-Bardou é uma plataforma web de identificação de aves por meio de inteligência artificial, criada com o propósito de aproximar pessoas da biodiversidade e tornar o conhecimento sobre as espécies mais acessível.
+# 🐦 Bardou
+
+## O que que é esse passarinho?
+> Bardou é uma plataforma web de identificação de aves por meio de inteligência artificial, criada com o propósito de aproximar pessoas da biodiversidade e tornar o conhecimento sobre as espécies mais acessível.
 O projeto começa com um olhar especial para as aves do Nordeste brasileiro, reunindo tecnologia, curiosidade e educação ambiental em um só lugar.
 
 <img width="960" height="1280" alt="WhatsApp Image 2026-12-14 at 17 27 45" src="https://github.com/user-attachments/assets/7be4ac47-74fb-43b6-a162-ae3fbd91bae0" />
-A história começou com Ignacio.
-Tyrannus melancholicus · Suiriri
 
-O primeiro passarinho que inspirou o Bardou.
+> [!NOTE]
+> A história começou com Ignacio. <BR>
+> Tyrannus melancholicus · Suiriri <BR>
+> O passarinho que inspirou o Bardou.
 
 Uma experiência que começou com uma simples dúvida e se transformou em um projeto para aproximar pessoas da natureza.
 
-💚 A história por trás do projeto
+## 💚 A história por trás do projeto
 
 O Bardou nasceu de uma experiência pessoal que mudou a forma como passei a enxergar os pequenos animais ao meu redor.
 
@@ -39,10 +41,10 @@ Mais do que identificar aves, quero que o projeto incentive as pessoas a conhece
 
 Tudo começou com um pequeno passarinho chamado Ignacio e uma pergunta: "O que que é esse passarinho?"
 
-🎯 Objetivo
+## 🎯 Objetivo
 Desenvolver uma plataforma capaz de identificar espécies de aves a partir de fotografias, utilizando inteligência artificial e fontes de dados sobre biodiversidade.
 
-Além da identificação, a plataforma pretende oferecer informações acessíveis sobre:
+### Além da identificação, a plataforma pretende oferecer informações acessíveis sobre:
 - Nome popular e nome científico;
 - Características físicas;
 - Habitat e distribuição geográfica;
@@ -53,46 +55,46 @@ Além da identificação, a plataforma pretende oferecer informações acessíve
 - Curiosidades sobre cada espécie.
 O projeto também pretende oferecer orientações responsáveis para pessoas que encontram aves silvestres, especialmente filhotes.
 
-✨ Funcionalidades planejadas
-- [ ] Identificação de aves por fotografia utilizando IA.
-- [ ] Apresentação das possíveis espécies identificadas.
-- [ ] Exibição do nível de confiança da identificação.
-- [ ] Catálogo de espécies de aves do Nordeste brasileiro.
-- [ ] Fichas informativas sobre cada espécie.
-- [ ] Pesquisa e filtros de espécies.
-- [ ] Histórico de identificações.
-- [ ] Sistema de favoritos.
-- [ ] Diário de observações.
-- [ ] Mapa de distribuição das espécies.
-- [ ] Orientações para situações envolvendo filhotes e aves silvestres.
+### ✨ Funcionalidades planejadas
+- [x] Identificação de aves por fotografia utilizando IA.
+- [x] Apresentação das possíveis espécies identificadas.
+- [x] Exibição do nível de confiança da identificação.
+- [x] Catálogo de espécies de aves do Nordeste brasileiro.
+- [x] Fichas informativas sobre cada espécie.
+- [x] Pesquisa e filtros de espécies.
+- [x]Histórico de identificações.
+- [x] Sistema de favoritos.
+- [x] Diário de observações.
+- [x] Mapa de distribuição das espécies.
+- [x] Orientações para situações envolvendo filhotes e aves silvestres.
 As funcionalidades serão implementadas gradualmente, conforme a evolução do projeto.
 
-🛠️ Tecnologias
+### 🛠️ Tecnologias
 Tecnologias previstas para o desenvolvimento:
-Tecnologia	Finalidade
-Next.js	Desenvolvimento Full Stack
-TypeScript	Tipagem estática
-Tailwind CSS	Estilização da interface
-Node.js	Ambiente de execução
-PostgreSQL	Banco de dados
-Supabase	Infraestrutura de dados e armazenamento
-Prisma	ORM
-API de Inteligência Artificial	Reconhecimento de espécies
-Git e GitHub	Versionamento
 
-🌎 Propósito
+| Tecnologias   | Finalidades |
+| ------------- | ------------- |
+| Next.js       | Desenvolvimento Full Stack  |
+| TypeScript    | Tipagem estática  |
+| Tailwind CSS  | Estilização da interface  |
+| Node.js       | Ambiente de execução  |
+| PostgreSQL  |   Banco de dados  |
+| Supabase    |   Infraestrutura de dados e armazenamento  |
+| Prisma      |   ORM  |
+| API de Inteligência Artificial  |  Reconhecimento de espécies  |
+	
+
+## 🌎 Propósito
 O Bardou não pretende ser apenas uma ferramenta de reconhecimento de imagens.
 
 A proposta é incentivar a curiosidade, aproximar as pessoas da natureza e facilitar o acesso a informações sobre a biodiversidade brasileira.
 
 Afinal, identificar uma ave pode ser o começo de uma descoberta muito maior.
 
-🚧 Status do projeto
-Em planejamento e desenvolvimento.
+### 🚧 Status do projeto
+> [!WARNING]
+> Em planejamento e desenvolvimento..
 
 Este projeto está sendo desenvolvido como parte do meu portfólio Full Stack, desde a concepção do produto até sua implementação, integração com inteligência artificial e publicação.
 
-Bardou - O que que é esse passarinho? Descubra! 🐦💚
-
-
-
+## Bardou - O que que é esse passarinho? Descubra! 🐦💚
