@@ -4,7 +4,7 @@
 > Bardou é uma plataforma web de identificação de aves por meio de inteligência artificial, criada com o propósito de aproximar pessoas da biodiversidade e tornar o conhecimento sobre as espécies mais acessível.
 O projeto começa com um olhar especial para as aves do Nordeste brasileiro, reunindo tecnologia, curiosidade e educação ambiental em um só lugar.
 
-<img width="960" height="1280" alt="WhatsApp Image 2026-12-14 at 17 27 45" src="https://github.com/user-attachments/assets/7be4ac47-74fb-43b6-a162-ae3fbd91bae0" />
+<img width="960" height="628" alt="WhatsApp Image 2026-12-14 at 17 45 44" src="https://github.com/user-attachments/assets/c1743642-3a34-4e45-8e9a-6a4d0164ad2f" />
 
 > [!NOTE]
 > A história começou com Ignacio. <BR>
