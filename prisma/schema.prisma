@@ -30,6 +30,13 @@ enum OccurrenceType {
   VAGRANT
 }
 
+// Situação dos textos descritivos da espécie
+enum TextStatus {
+  NO_TEXT
+  AI_UNREVIEWED
+  REVIEWED
+}
+
 model Species {
   id                 Int                @id @default(autoincrement())
   slug               String             @unique
@@ -40,32 +47,59 @@ model Species {
   diet               String?
   conservationStatus ConservationStatus @default(NOT_EVALUATED) @map("conservation_status")
 
-  // Campos sugeridos (seu objetivo prevê exibir esses dados)
   physicalCharacteristics String? @map("physical_characteristics")
   behavior                String?
   reproduction            String?
   curiosities             String?
 
+  // Identificadores nas fontes externas
+  ebirdCode          String? @unique @map("ebird_code")
+  gbifKey            Int?    @map("gbif_key")
+  inaturalistTaxonId Int?    @map("inaturalist_taxon_id")
+
+  // Origem e situação dos textos
+  textSourceTitle   String?    @map("text_source_title")
+  textSourceUrl     String?    @map("text_source_url")
+  textSourceLicense String?    @map("text_source_license")
+  textStatus        TextStatus @default(NO_TEXT) @map("text_status")
+
   createdAt DateTime @default(now()) @map("created_at")
   updatedAt DateTime @updatedAt @map("updated_at")
 
   regions               SpeciesRegion[]
+  images                SpeciesImage[]
   identificationResults IdentificationResult[]
 
   @@map("species")
 }
 
 model SpeciesRegion {
-  id             Int            @id @default(autoincrement())
-  speciesId      Int            @map("species_id")
-  state          String         @db.VarChar(2)
-  occurrenceType OccurrenceType @map("occurrence_type")
+  id             Int             @id @default(autoincrement())
+  speciesId      Int             @map("species_id")
+  state          String          @db.VarChar(2)
+  occurrenceType OccurrenceType? @map("occurrence_type")
 
   species Species @relation(fields: [speciesId], references: [id], onDelete: Cascade)
 
   @@unique([speciesId, state])
   @@index([state])
   @@map("species_regions")
+}
+
+model SpeciesImage {
+  id          Int      @id @default(autoincrement())
+  speciesId   Int      @map("species_id")
+  url         String
+  attribution String
+  licenseCode String   @map("license_code")
+  source      String
+  sourceUrl   String?  @map("source_url")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  species Species @relation(fields: [speciesId], references: [id], onDelete: Cascade)
+
+  @@unique([speciesId, url])
+  @@map("species_images")
 }
 
 model Identification {
